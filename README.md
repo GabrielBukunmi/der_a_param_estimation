@@ -26,9 +26,9 @@ cd der_a_param_estimation
 ```
 
 ### Requirements
-- MATLAB (R2022a or later recommended)  
+- MATLAB (R2024b or later)  
 - Simulink  
-- Control system toolbox  
+- Control System Toolbox  
 
 All scripts are self-contained. No additional dependencies are required.  
 
